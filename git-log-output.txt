@@ -1,0 +1,25 @@
+commit 7e2770ee5ca605210b602ec9b127a383cc9d26d2
+Author: Demetrius <dtr@njit.edu>
+Date:   Tue May 12 22:13:50 2026 -0400
+
+    Revert "More Text"
+    
+    This reverts commit 8436e680ef06da8bcf8480a29b28f9b393b971b3.
+
+commit 8436e680ef06da8bcf8480a29b28f9b393b971b3
+Author: Demetrius <dtr@njit.edu>
+Date:   Tue May 12 22:12:57 2026 -0400
+
+    More Text
+
+commit 6f5ce17052655164225f9f6825531539735a7e06
+Author: Demetrius <dtr@njit.edu>
+Date:   Tue May 12 20:32:09 2026 -0400
+
+    OS Commit
+
+commit 9fa0d18a1bf746a6911603074adc8040812d6587
+Author: Demetrius <dtr@njit.edu>
+Date:   Tue May 12 17:58:44 2026 -0400
+
+    Initial Commit
